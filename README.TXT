@@ -22,3 +22,25 @@ list.
 
 24: It says 0 becuase we did not enroll any students
 
+31: 0= int
+    "hello"= string
+    101= int
+    -1= int
+    true= boolean
+    "33"= string
+    3.1415= double
+    
+32: Define it in the class as a variable
+
+33: public void Name(String name){
+}
+
+34: public int average(int grade1,int grade2){
+    
+    grade3=(grade1 + grade2)/ 2;
+    System.out.println(grade3);
+    return grade3;
+}
+
+36: no it can only come from 1 class
+    
