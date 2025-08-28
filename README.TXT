@@ -16,3 +16,9 @@ some simple code. See chapters one and three of the book.
 To use this project, create some Student objects, then create a LabClass object.
 Add the students to the class using the "enrolStudent" method. Print a class
 list.
+
+***********Anwsers*************
+22: When using getName its calling the String in the name slot of the instance
+
+24: It says 0 becuase we did not enroll any students
+
